@@ -11,6 +11,12 @@ import {
 
 import rawData from "../assets/btc.json";
 
+const formatTime = (timestamp) =>
+  new Date(Number(timestamp)).toLocaleTimeString([], {
+    hour: "2-digit",
+    minute: "2-digit",
+  });
+
 const data = rawData.map((item) => {
   const open = parseFloat(item.open);
   const close = parseFloat(item.close);
@@ -22,10 +28,7 @@ const data = rawData.map((item) => {
     close,
     high,
     low,
-    time: new Date(item.openTime).toLocaleTimeString([], {
-      hour: "2-digit",
-      minute: "2-digit",
-    }),
+    time: formatTime(item.openTime),
   };
 });
 
@@ -82,7 +85,7 @@ function FinancialChart() {
         data={data}
         responsive
       >
-        <XAxis dataKey="time" minTickGap={32} />
+        <XAxis dataKey="time" />
         <YAxis domain={["dataMin - 1", "dataMax + 1"]} orientation="left" />
         <Bar dataKey={barDataKey} shape={Candlestick}>
           <ErrorBar

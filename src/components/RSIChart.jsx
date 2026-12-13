@@ -1,5 +1,4 @@
 import {
-  CartesianGrid,
   Tooltip,
   Line,
   LineChart,
@@ -9,6 +8,12 @@ import {
 } from "recharts";
 
 import rawData from "../assets/btc.json";
+
+const formatTime = (timestamp) =>
+  new Date(Number(timestamp)).toLocaleTimeString([], {
+    hour: "2-digit",
+    minute: "2-digit",
+  });
 
 const data = rawData.map((item) => {
   const open = parseFloat(item.open);
@@ -25,10 +30,7 @@ const data = rawData.map((item) => {
     high,
     low,
     volume,
-    time: new Date(item.openTime).toLocaleTimeString([], {
-      hour: "2-digit",
-      minute: "2-digit",
-    }),
+    time: formatTime(item.openTime),
     rsi,
   };
 });
@@ -36,6 +38,12 @@ const data = rawData.map((item) => {
 const CustomTooltip = ({ active, payload }) => {
   if (active && payload && payload.length) {
     const item = payload[0].payload;
+
+    const rsiText =
+      item.rsi == null || Number.isNaN(Number(item.rsi))
+        ? "N/A"
+        : Number(item.rsi).toFixed(2);
+
     return (
       <div
         style={{
@@ -53,10 +61,8 @@ const CustomTooltip = ({ active, payload }) => {
         <p style={{ margin: "0 0 5px 0" }}>
           <strong>Time: {item.time}</strong>
         </p>
-        <p style={{ margin: 0 }}>Open: ${item.open.toFixed(2)}</p>
-        <p style={{ margin: 0 }}>High: ${item.high.toFixed(2)}</p>
-        <p style={{ margin: 0 }}>Low: ${item.low.toFixed(2)}</p>
         <p style={{ margin: 0 }}>Close: ${item.close.toFixed(2)}</p>
+        <p style={{ margin: 0 }}>RSI: {rsiText}</p>
       </div>
     );
   }
@@ -70,12 +76,12 @@ function RSIChart() {
         data={data}
         responsive
       >
-        <XAxis dataKey="time" />
+        <XAxis dataKey="openTime" tickFormatter={formatTime} />
         <YAxis domain={[0, 100]} ticks={[30, 50, 70, 100]} orientation="left" />
-        <ReferenceLine y={70} stroke="#ef4444" strokeDasharray="4 4" />
-        <ReferenceLine y={30} stroke="#22c55e" strokeDasharray="4 4" />
-        <Line dataKey="rsi" strokeWidth={2} dot={false} connectNulls></Line>
-        <Tooltip />
+        <ReferenceLine y={70} stroke="#3b82f6" strokeDasharray="4 4" />
+        <ReferenceLine y={30} stroke="#3b82f6" strokeDasharray="4 4" />
+        <Line dataKey="rsi" strokeWidth={2} dot={false} connectNulls />
+        <Tooltip filterNull={false} content={<CustomTooltip />} />
       </LineChart>
     </>
   );
