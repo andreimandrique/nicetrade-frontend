@@ -9,10 +9,12 @@ import {
 
 import rawData from "../assets/btc.json";
 
-const formatTime = (timestamp) =>
-  new Date(Number(timestamp)).toLocaleTimeString([], {
+const formatUtcTime24 = (timestamp) =>
+  new Date(Number(timestamp)).toLocaleTimeString("en-GB", {
     hour: "2-digit",
     minute: "2-digit",
+    hour12: false,
+    timeZone: "UTC",
   });
 
 const data = rawData.map((item) => {
@@ -30,7 +32,7 @@ const data = rawData.map((item) => {
     high,
     low,
     volume,
-    time: formatTime(item.openTime),
+    time: formatUtcTime24(item.openTime),
     rsi,
   };
 });
@@ -76,7 +78,7 @@ function RSIChart() {
         data={data}
         responsive
       >
-        <XAxis dataKey="openTime" tickFormatter={formatTime} />
+        <XAxis dataKey="openTime" tickFormatter={formatUtcTime24} />
         <YAxis domain={[0, 100]} ticks={[30, 50, 70, 100]} orientation="left" />
         <ReferenceLine y={70} stroke="#3b82f6" strokeDasharray="4 4" />
         <ReferenceLine y={30} stroke="#3b82f6" strokeDasharray="4 4" />

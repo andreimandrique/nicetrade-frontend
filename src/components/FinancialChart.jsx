@@ -11,10 +11,12 @@ import {
 
 import rawData from "../assets/btc.json";
 
-const formatTime = (timestamp) =>
-  new Date(Number(timestamp)).toLocaleTimeString([], {
+const formatUtcTime24 = (timestamp) =>
+  new Date(Number(timestamp)).toLocaleTimeString("en-GB", {
     hour: "2-digit",
     minute: "2-digit",
+    hour12: false,
+    timeZone: "UTC",
   });
 
 const data = rawData.map((item) => {
@@ -28,7 +30,7 @@ const data = rawData.map((item) => {
     close,
     high,
     low,
-    time: formatTime(item.openTime),
+    time: formatUtcTime24(item.openTime),
   };
 });
 
