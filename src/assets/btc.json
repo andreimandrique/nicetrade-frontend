@@ -8,7 +8,8 @@
     "volume": "0.02109000",
     "openTime": 1789660800000,
     "closeTime": 1789664399999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -19,7 +20,8 @@
     "volume": "0.05933000",
     "openTime": 1789664400000,
     "closeTime": 1789667999999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -30,7 +32,8 @@
     "volume": "0.00188000",
     "openTime": 1789668000000,
     "closeTime": 1789671599999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -41,7 +44,8 @@
     "volume": "0.00764000",
     "openTime": 1789671600000,
     "closeTime": 1789675199999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -52,7 +56,8 @@
     "volume": "0.00031000",
     "openTime": 1789675200000,
     "closeTime": 1789678799999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -63,7 +68,8 @@
     "volume": "0.01252000",
     "openTime": 1789678800000,
     "closeTime": 1789682399999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -74,7 +80,8 @@
     "volume": "0.04868000",
     "openTime": 1789682400000,
     "closeTime": 1789685999999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -85,7 +92,8 @@
     "volume": "0.07978000",
     "openTime": 1789686000000,
     "closeTime": 1789689599999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -96,7 +104,8 @@
     "volume": "0.08190000",
     "openTime": 1789689600000,
     "closeTime": 1789693199999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -107,7 +116,8 @@
     "volume": "0.01751000",
     "openTime": 1789693200000,
     "closeTime": 1789696799999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -118,7 +128,8 @@
     "volume": "0.03457000",
     "openTime": 1789696800000,
     "closeTime": 1789700399999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -129,7 +140,8 @@
     "volume": "0.04419000",
     "openTime": 1789700400000,
     "closeTime": 1789703999999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -140,7 +152,8 @@
     "volume": "0.00447000",
     "openTime": 1789704000000,
     "closeTime": 1789707599999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -151,7 +164,8 @@
     "volume": "0.01174000",
     "openTime": 1789707600000,
     "closeTime": 1789711199999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": null
   },
   {
     "symbol": "BTCUSD",
@@ -162,7 +176,8 @@
     "volume": "0.00825000",
     "openTime": 1789711200000,
     "closeTime": 1789714799999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 77.07553496311593
   },
   {
     "symbol": "BTCUSD",
@@ -173,7 +188,8 @@
     "volume": "0.01893000",
     "openTime": 1789714800000,
     "closeTime": 1789718399999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 79.64726121788554
   },
   {
     "symbol": "BTCUSD",
@@ -184,7 +200,8 @@
     "volume": "1.14252000",
     "openTime": 1789718400000,
     "closeTime": 1789721999999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 84.45762632025861
   },
   {
     "symbol": "BTCUSD",
@@ -195,7 +212,8 @@
     "volume": "1.70638000",
     "openTime": 1789722000000,
     "closeTime": 1789725599999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 82.16253348108421
   },
   {
     "symbol": "BTCUSD",
@@ -206,7 +224,8 @@
     "volume": "0.71859000",
     "openTime": 1789725600000,
     "closeTime": 1789729199999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 83.24104767717014
   },
   {
     "symbol": "BTCUSD",
@@ -217,7 +236,8 @@
     "volume": "1.31289000",
     "openTime": 1789729200000,
     "closeTime": 1789732799999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 73.49173773682628
   },
   {
     "symbol": "BTCUSD",
@@ -228,7 +248,8 @@
     "volume": "1.58468000",
     "openTime": 1789732800000,
     "closeTime": 1789736399999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 74.18428534995523
   },
   {
     "symbol": "BTCUSD",
@@ -239,7 +260,8 @@
     "volume": "5.19464000",
     "openTime": 1789736400000,
     "closeTime": 1789739999999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 87.23016012999969
   },
   {
     "symbol": "BTCUSD",
@@ -250,7 +272,8 @@
     "volume": "4.61489000",
     "openTime": 1789740000000,
     "closeTime": 1789743599999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 90.00823647209049
   },
   {
     "symbol": "BTCUSD",
@@ -261,7 +284,8 @@
     "volume": "4.37511000",
     "openTime": 1789743600000,
     "closeTime": 1789747199999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 85.79634326915388
   },
   {
     "symbol": "BTCUSD",
@@ -272,7 +296,8 @@
     "volume": "8.48883000",
     "openTime": 1789747200000,
     "closeTime": 1789750799999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 86.36267737018322
   },
   {
     "symbol": "BTCUSD",
@@ -283,7 +308,8 @@
     "volume": "2.18888000",
     "openTime": 1789750800000,
     "closeTime": 1789754399999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 86.64931343494698
   },
   {
     "symbol": "BTCUSD",
@@ -294,7 +320,8 @@
     "volume": "1.40685000",
     "openTime": 1789754400000,
     "closeTime": 1789757999999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 86.64931343494698
   },
   {
     "symbol": "BTCUSD",
@@ -305,7 +332,8 @@
     "volume": "2.86345000",
     "openTime": 1789758000000,
     "closeTime": 1789761599999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 87.56335100225792
   },
   {
     "symbol": "BTCUSD",
@@ -316,7 +344,8 @@
     "volume": "0.93220000",
     "openTime": 1789761600000,
     "closeTime": 1789765199999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 85.442537590615
   },
   {
     "symbol": "BTCUSD",
@@ -327,6 +356,7 @@
     "volume": "0.67020000",
     "openTime": 1789765200000,
     "closeTime": 1789768799999,
-    "isFinal": true
+    "isFinal": true,
+    "rsi": 85.81224964363113
   }
 ]

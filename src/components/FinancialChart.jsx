@@ -1,5 +1,4 @@
 import {
-  CartesianGrid,
   BarChart,
   Tooltip,
   ErrorBar,
@@ -83,9 +82,8 @@ function FinancialChart() {
         data={data}
         responsive
       >
-        <CartesianGrid vertical={false} />
-        <XAxis dataKey="time" />
-        <YAxis domain={["dataMin - 1", "dataMax + 1"]} orientation="right" />
+        <XAxis dataKey="time" minTickGap={32} />
+        <YAxis domain={["dataMin - 1", "dataMax + 1"]} orientation="left" />
         <Bar dataKey={barDataKey} shape={Candlestick}>
           <ErrorBar
             dataKey={whiskerDataKey}

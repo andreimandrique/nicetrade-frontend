@@ -1,11 +1,13 @@
 import FinancialChart from "./components/FinancialChart.jsx";
-import SampleChart from "./components/SampleChart.jsx";
+
+import RsiChart from "./components/RSIChart.jsx";
 
 function App() {
   return (
     <>
       <FinancialChart />
-      <SampleChart />
+
+      <RsiChart />
     </>
   );
 }
